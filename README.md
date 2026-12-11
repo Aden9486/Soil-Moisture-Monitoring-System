@@ -51,9 +51,8 @@ If you later identify the sensor module model or obtain a circuit diagram from t
 
 ```text
 Soil-Moisture-Monitoring-System/
-├── Images/
-│   └── project-overview.jpg
 ├── Components.txt
+├── README.md
 ├── Test-Observations.md
-└── README.md
+└── project-overview.jpg
 ```
