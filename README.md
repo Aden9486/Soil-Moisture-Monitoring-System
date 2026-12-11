@@ -27,7 +27,7 @@ Only the dry-soil buzzer response has been recorded here. Add the result of a se
 
 ## Project photograph
 
-![Photograph of the soil moisture detection and alarm kit](Images/project-overview.jpg)
+![Photograph of the soil moisture detection and alarm kit](project-overview.jpg)
 
 ## Test record
 
