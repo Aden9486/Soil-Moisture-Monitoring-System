@@ -1,0 +1,14 @@
+PROJECT: Soil Moisture Detection and Alarm System
+
+Components visible in the supplied project photograph:
+1. Two-prong soil-moisture probe
+2. Sensor-control module (exact model not confirmed)
+3. Buzzer
+4. 9V battery
+5. Inline switch
+6. Connecting wires
+
+Notes:
+- No Arduino UNO is visible in the supplied photograph.
+- No Arduino program or source code was provided.
+- Confirm the exact sensor-module model and any additional components before adding them to this list.
